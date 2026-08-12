@@ -1,0 +1,23 @@
+Package: twstac
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Helen", "Miller",
+      email = "helenrm64@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Small package with some basic functionality for pulling data from the Teal Waters stac server. 
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Imports: 
+    rstac,
+    terra
+Config/roxygen2/version: 8.1.0
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
